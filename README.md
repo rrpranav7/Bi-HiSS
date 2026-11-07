@@ -4,7 +4,7 @@ This repository contains the source code of Bi-HiSS Mamba 2D: A Spatially Enhanc
 
 This model was run on one NVIDIA GH200 for each dataset. This can also be runned on one A100 for each dataset.
 
-Apart from the PyYAML version in the requirements.txt, you can use the latest version of each of the mentioned modules. I have experimented with running on RTX 5080, and it did work. 
+Apart from the PyYAML version in the requirements.txt, you can use the latest version of each of the mentioned modules. I have experimented with running on RTX 5080 and it did work. 
 
 ## Environment and Additional Configuration
 
